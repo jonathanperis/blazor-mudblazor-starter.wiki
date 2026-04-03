@@ -7,6 +7,7 @@ blazor-mudblazor-starter/
 │   └── workflows/
 │       ├── build-check.yml             # PR validation: .NET build + Docker build + health check
 │       ├── codeql.yml                  # CodeQL security analysis
+│       ├── deploy.yml                  # GitHub Pages deployment
 │       └── main-release.yml            # Release: optimized build + GHCR push + Azure deploy
 ├── src/
 │   └── WebClient/
@@ -58,4 +59,4 @@ Contains MudDialog components used by the Weather page for Add, Edit, and Remove
 
 ### `.github/workflows/`
 
-Contains three GitHub Actions workflows: `build-check.yml` for PR validation (includes container health check against `/healthz`), `main-release.yml` for production releases to GHCR and Azure, and `codeql.yml` for security analysis.
+Contains four GitHub Actions workflows: `build-check.yml` for PR validation (includes container health check against `/healthz`), `main-release.yml` for production releases to GHCR and Azure, `codeql.yml` for security analysis, and `deploy.yml` for GitHub Pages deployment.

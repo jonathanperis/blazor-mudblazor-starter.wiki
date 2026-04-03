@@ -68,6 +68,10 @@ Triggered on push to `main` or manual dispatch. Runs three sequential jobs:
 
 Runs CodeQL security analysis on the codebase.
 
+### deploy.yml (GitHub Pages)
+
+Triggered on push to `main` or manual dispatch. Deploys the static `docs/` directory to GitHub Pages using `actions/configure-pages`, `actions/upload-pages-artifact`, and `actions/deploy-pages`.
+
 ---
 
 ## Azure Web App
